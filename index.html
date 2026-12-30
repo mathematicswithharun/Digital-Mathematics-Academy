@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Mathematics Academy</title>
+<style>
+:root{--green:#155b3b;--dark:#0b3926;--gold:#e8bd55;--paper:#f6faf5;--ink:#203329}
+*{box-sizing:border-box}body{margin:0;font:16px Arial,sans-serif;line-height:1.6;color:var(--ink);background:var(--paper)}
+header{background:var(--dark);color:white;padding:16px 5%;border-bottom:4px solid var(--gold);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-weight:bold;color:var(--gold);font-size:1.2rem}nav{display:flex;gap:13px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:60px 6%;background:linear-gradient(135deg,#e5f2e8,#fff5d9)}h1{color:var(--dark);font-size:clamp(2rem,5vw,3.2rem);margin:0}.tag{font-size:1.2rem;font-weight:bold}
+.btn{display:inline-block;padding:12px 18px;border:0;border-radius:8px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:bold;cursor:pointer}.green{background:var(--green);color:white}.btn:disabled{opacity:.5;cursor:not-allowed}
+section{max-width:1080px;margin:auto;padding:40px 6%}h2{color:var(--green)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card,.panel{background:white;padding:19px;border:1px solid #dce9dd;border-radius:12px;box-shadow:0 4px 14px #123b2010}.card h3{color:var(--green);margin:0}
+table{width:100%;border-collapse:collapse;background:white}th,td{padding:12px;text-align:left;border-bottom:1px solid #e2eae2}th{background:var(--green);color:white}
+label{display:block;font-weight:bold;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #b9cbbd;border-radius:8px;font:inherit;background:white}.fee{font-size:1.2rem;font-weight:bold;color:var(--green)}
+.notice{padding:13px;background:#fff8e8;border-left:4px solid var(--gold);margin:15px 0}.muted{font-size:.92rem;color:#596c60}
+footer{text-align:center;background:var(--dark);color:white;padding:24px;border-top:4px solid var(--gold)}
+.auth-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.status{padding:10px;border-radius:8px;background:#eef6ee;margin:10px 0}.hidden{display:none!important}.student-row{border-bottom:1px solid #e2eae2;padding:12px 0}.link-box{overflow-wrap:anywhere}
+@media(max-width:620px){header{justify-content:center;text-align:center}nav{justify-content:center}section{padding:30px 5%}}
+</style>
+</head>
+<body>
+<header><div class="brand">Digital Mathematics Academy</div><nav>
+<a href="#home">Home</a><a href="#courses">Classes</a><a href="#fees">Fees</a><a href="#admission">Admission</a><a href="#payment">Payment</a><a href="#account">Login</a><a href="#zoom">Zoom Classes</a><a href="#contact">Contact</a>
+</nav></header>
+<main>
+<section class="hero" id="home"><h1>Digital Mathematics Academy</h1>
+<p class="tag">Passionate teaching that turns math anxiety into confidence.</p>
+<p>Online mathematics tuition for Classes 3rd to 10th. Learn step by step, strengthen your basics and build confidence.</p>
+<a class="btn green" href="#admission">Book Your Seat</a></section>
+
+<section id="courses"><h2>Our Classes</h2><div class="cards">
+<div class="card"><h3>Class 3rd</h3>Build strong mathematical basics.</div><div class="card"><h3>Class 4th</h3>Learn concepts through practice.</div>
+<div class="card"><h3>Class 5th</h3>Strengthen problem-solving skills.</div><div class="card"><h3>Class 6th</h3>Understand core mathematics.</div>
+<div class="card"><h3>Class 7th</h3>Build confidence with practice.</div><div class="card"><h3>Class 8th</h3>Prepare for higher-level concepts.</div>
+<div class="card"><h3>Class 9th</h3>Concept clarity and exam practice.</div><div class="card"><h3>Class 10th</h3>Focused learning and exam preparation.</div></div></section>
+
+<section id="fees"><h2>Monthly Tuition Fees</h2><table><tr><th>Class</th><th>Monthly fee</th></tr>
+<tr><td>3rd</td><td>₹200</td></tr><tr><td>4th</td><td>₹200</td></tr><tr><td>5th</td><td>₹200</td></tr>
+<tr><td>6th</td><td>₹300</td></tr><tr><td>7th</td><td>₹300</td></tr><tr><td>8th</td><td>₹300</td></tr>
+<tr><td>9th</td><td>₹400</td></tr><tr><td>10th</td><td>₹400</td></tr></table><p class="muted">Monthly tuition only. No one-time admission fee.</p></section>
+
+<section id="admission"><h2>Book Your Seat — Online Admission</h2><div class="panel">
+<p>Fill in the details to send an admission request on WhatsApp.</p><form id="admissionForm">
+<label for="studentName">Student name</label><input id="studentName" required placeholder="Student's full name">
+<label for="mobile">Student/parent mobile number</label><input id="mobile" required inputmode="tel" placeholder="Mobile number">
+<label for="classSelect">Select class</label><select id="classSelect" required><option value="">Choose class</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option></select>
+<p class="fee" id="admissionFee">Monthly fee: Select a class</p><button class="btn green" type="submit">Send Admission Request on WhatsApp</button></form></div></section>
+
+<section id="payment"><h2>Pay Monthly Tuition Fee</h2><div class="panel">
+<label for="payClass">Select class</label><select id="payClass"><option value="">Choose class</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option></select>
+<p class="fee" id="payFee">Monthly fee: Select a class</p><p>FamPay UPI ID: <strong>9682346379@fam</strong></p>
+<a class="btn green" id="payNow" href="#" aria-disabled="true">Pay Now with UPI</a>
+<div class="notice"><strong>After payment:</strong> Send the payment screenshot, student's name and class on WhatsApp. Payment is manually confirmed. Check the UPI ID and amount before approving.</div>
+<a class="btn" id="paymentWhatsApp" href="https://wa.me/919682346379?text=Hello%2C%20I%20have%20paid%20my%20tuition%20fee.%20I%20will%20send%20the%20screenshot." target="_blank" rel="noopener">Send Payment Screenshot on WhatsApp</a>
+<p class="muted">This is a direct UPI link, not an automated payment gateway. It depends on UPI app support and an active UPI ID.</p></div></section>
+
+<section id="account"><h2>Separate Student & Teacher Login</h2>
+<div class="notice">Students: create an account, then use Student Login. Teacher: use the separate Teacher Login. Student admission must be approved before Zoom access is available.</div>
+<div id="authMessage" class="status" role="status">Checking Firebase connection…</div>
+<div id="authForms" class="auth-grid hidden">
+<div class="panel"><h3>Student Registration</h3><form id="registerForm">
+<label for="regName">Student full name</label><input id="regName" required>
+<label for="regMobile">Student/parent mobile number</label><input id="regMobile" required inputmode="tel">
+<label for="regClass">Class</label><select id="regClass" required><option value="">Choose class</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option></select>
+<label for="regEmail">Email address</label><input id="regEmail" type="email" required>
+<label for="regPassword">Password (at least 6 characters)</label><input id="regPassword" type="password" minlength="6" required>
+<button class="btn green" type="submit">Create Student Account</button></form></div>
+<div class="panel" id="student-login"><h3>Student Login</h3><p class="muted">For admitted students to view their own class dashboard and Zoom link.</p><form id="studentLoginForm">
+<label for="studentLoginEmail">Student email address</label><input id="studentLoginEmail" type="email" required>
+<label for="studentLoginPassword">Password</label><input id="studentLoginPassword" type="password" required>
+<button class="btn green" type="submit">Student Login</button></form></div>
+<div class="panel" id="teacher-login"><h3>Teacher Login</h3><p class="muted">For the academy teacher only. Opens the Teacher Dashboard.</p><form id="teacherLoginForm">
+<label for="teacherLoginEmail">Teacher email address</label><input id="teacherLoginEmail" type="email" required>
+<label for="teacherLoginPassword">Password</label><input id="teacherLoginPassword" type="password" required>
+<button class="btn green" type="submit">Teacher Login</button></form></div>
+<div class="panel"><h3>Account</h3><p class="muted">Use Logout when switching between teacher and student accounts. Never share your password.</p><button class="btn" id="logoutBtn" type="button" disabled>Logout</button></div></div>
+<div id="studentArea" class="panel hidden"><h3>Student Dashboard</h3><p id="studentStatus"></p><div id="studentZoom"></div></div>
+<div id="teacherArea" class="panel hidden"><h3>Teacher Dashboard</h3><p>Manage student admission requests and daily Zoom links.</p>
+<h4>Student admissions</h4><div id="studentList">Loading student records…</div>
+<h4>Update class Zoom links</h4><form id="zoomForm">
+<label for="zoomClass">Class</label><select id="zoomClass" required><option value="">Choose class</option><option>3rd</option><option>4th</option><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>9th</option><option>10th</option></select>
+<label for="zoomUrl">Zoom meeting URL</label><input id="zoomUrl" type="url" placeholder="https://zoom.us/j/..." required>
+<label for="zoomNote">Optional class note</label><input id="zoomNote" placeholder="e.g. Today's mathematics class">
+<button class="btn green" type="submit">Save Zoom Link</button></form>
+<p class="muted">Only the teacher account identified in the website configuration can use this dashboard. Students see a link only after approval and only for their registered class.</p></div>
+</section>
+
+<section id="zoom"><h2>Online Classes Through Zoom</h2><div class="panel">
+<p>Online classes are conducted through Zoom. Meeting links can change daily and differ by class.</p>
+<div class="notice">Admitted students can log in above to see the Zoom link for their class. If you are not yet registered, please send an admission request.</div>
+<a class="btn green" href="https://wa.me/919682346379?text=Please%20send%20me%20the%20current%20Zoom%20class%20details." target="_blank" rel="noopener">Request Zoom Class Details</a></div></section>
+
+<section id="about"><h2>About the Teacher</h2><div class="panel"><p>I am currently pursuing BA Honours in Mathematics and am passionate about teaching mathematics. My aim is to make mathematics simple, interesting and confidence-building for every student.</p></div></section>
+<section id="contact"><h2>Contact Us</h2><div class="panel"><p>For admission, payment confirmation and Zoom class details:</p><p><strong>WhatsApp / Mobile: 96823 46379</strong></p><a class="btn green" href="https://wa.me/919682346379" target="_blank" rel="noopener">Contact on WhatsApp</a></div></section>
+</main><footer><strong>Digital Mathematics Academy</strong><br>Passionate teaching that turns math anxiety into confidence.</footer>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+import { getFirestore, doc, setDoc, getDoc, collection, getDocs, updateDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAmBnnzj-x1cqN7XdmLUIbyYrHDpVE-5xQ",
+  authDomain: "digital-mathematics-acad-5c44b.firebaseapp.com",
+  projectId: "digital-mathematics-acad-5c44b",
+  storageBucket: "digital-mathematics-acad-5c44b.firebasestorage.app",
+  messagingSenderId: "9587271310",
+  appId: "1:9587271310:web:46248ff710dcf89edc0bdf",
+  measurementId: "G-G2PB6WKR6K"
+};
+const TEACHER_UID = "GaXeQfGRJHQHt2IazBrKkYHobFi1";
+const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
+const $ = id => document.getElementById(id);
+const fees={'3rd':200,'4th':200,'5th':200,'6th':300,'7th':300,'8th':300,'9th':400,'10th':400}, phone='919682346379';
+const say = (message, bad=false) => { $('authMessage').textContent=message; $('authMessage').style.background=bad?'#fff0ee':'#eef6ee'; };
+$('authForms').classList.remove('hidden');
+
+$('classSelect').addEventListener('change',()=>{const c=$('classSelect').value;$('admissionFee').textContent=c?'Monthly fee: ₹'+fees[c]:'Monthly fee: Select a class';});
+$('admissionForm').addEventListener('submit',e=>{e.preventDefault();const c=$('classSelect').value,n=$('studentName').value.trim(),m=$('mobile').value.trim();const msg=`Hello, I want to book a seat at Digital Mathematics Academy.\nStudent name: ${n}\nMobile: ${m}\nClass: ${c}\nMonthly fee: ₹${fees[c]}`;window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank');});
+const pc=$('payClass'),pb=$('payNow');
+pc.addEventListener('change',()=>{const c=pc.value;if(!c){$('payFee').textContent='Monthly fee: Select a class';pb.href='#';pb.setAttribute('aria-disabled','true');pb.style.opacity='.55';return;}const amount=fees[c];$('payFee').textContent='Monthly fee: ₹'+amount;const q=new URLSearchParams({pa:'9682346379@fam',pn:'Digital Mathematics Academy',am:String(amount),cu:'INR',tn:'Monthly tuition fee - Class '+c});pb.href='upi://pay?'+q.toString();pb.removeAttribute('aria-disabled');pb.style.opacity='1';});
+pb.addEventListener('click',e=>{if(!pc.value){e.preventDefault();alert('Please select your class first.');}});
+$('paymentWhatsApp').addEventListener('click',()=>{const c=pc.value;if(c)$('paymentWhatsApp').href='https://wa.me/'+phone+'?text='+encodeURIComponent('Hello, I have paid ₹'+fees[c]+' for Class '+c+'. I will share the payment screenshot. Student name: ');});
+
+$('registerForm').addEventListener('submit',async e=>{
+ e.preventDefault();const name=$('regName').value.trim(),mobile=$('regMobile').value.trim(),className=$('regClass').value,email=$('regEmail').value.trim(),password=$('regPassword').value;
+ try{const cred=await createUserWithEmailAndPassword(auth,email,password);await setDoc(doc(db,'students',cred.user.uid),{name,mobile,className,email,status:'pending',createdAt:serverTimestamp()});say('Account created. Your admission is pending teacher approval. Please log in to check your status.');$('registerForm').reset();}
+ catch(err){say('Registration error: '+err.message,true);}
+});
+$('studentLoginForm').addEventListener('submit',async e=>{e.preventDefault();try{const cred=await signInWithEmailAndPassword(auth,$('studentLoginEmail').value.trim(),$('studentLoginPassword').value);if(cred.user.uid===TEACHER_UID){await signOut(auth);say('This is the teacher account. Please use Teacher Login.',true);return;}say('Student login successful.');}catch(err){say('Student login error: '+err.message,true);}});
+$('teacherLoginForm').addEventListener('submit',async e=>{e.preventDefault();try{const cred=await signInWithEmailAndPassword(auth,$('teacherLoginEmail').value.trim(),$('teacherLoginPassword').value);if(cred.user.uid!==TEACHER_UID){await signOut(auth);say('This account is not the registered teacher account. Please use Student Login.',true);return;}say('Teacher login successful.');}catch(err){say('Teacher login error: '+err.message,true);}});
+$('logoutBtn').addEventListener('click',async()=>{try{await signOut(auth);say('You are logged out.');}catch(err){say(err.message,true);}});
+
+async function loadTeacher(){
+ $('studentList').textContent='Loading…';
+ try{
+  const snap=await getDocs(collection(db,'students'));
+  if(snap.empty){$('studentList').textContent='No student registrations yet.';return;}
+  $('studentList').innerHTML='';
+  snap.forEach(s=>{
+   const d=s.data(), row=document.createElement('div');row.className='student-row';
+   const title=document.createElement('strong');title.textContent=(d.name||'Student')+' — Class '+(d.className||'Not set');
+   const details=document.createElement('p');details.textContent=(d.email||'')+' | '+(d.mobile||'')+' | Status: '+(d.status||'pending');
+   row.append(title,details);
+   if(d.status!=='approved'){const b=document.createElement('button');b.className='btn green';b.textContent='Approve admission';b.addEventListener('click',async()=>{try{await updateDoc(doc(db,'students',s.id),{status:'approved'});await loadTeacher();}catch(err){say('Could not approve: '+err.message,true);}});row.append(b);}
+   $('studentList').append(row);
+  });
+ }catch(err){$('studentList').textContent='Could not load students: '+err.message;}
+}
+async function loadStudent(uid){
+ $('studentArea').classList.remove('hidden');$('studentZoom').textContent='Loading your class details…';
+ try{
+  const snap=await getDoc(doc(db,'students',uid));
+  if(!snap.exists()){$('studentStatus').textContent='Your student profile is not available. Please contact the teacher.';$('studentZoom').textContent='';return;}
+  const d=snap.data();$('studentStatus').textContent='Welcome, '+d.name+'. Admission status: '+d.status+'. Class: '+d.className+'.';
+  if(d.status!=='approved'){$('studentZoom').textContent='Your admission is awaiting teacher approval. The Zoom link will appear here after approval.';return;}
+  const z=await getDoc(doc(db,'zoomLinks',d.className));
+  if(!z.exists()){$('studentZoom').textContent='No Zoom link has been added for your class yet.';return;}
+  const zd=z.data(),p=document.createElement('p'),a=document.createElement('a');p.textContent=(zd.note||'Your class Zoom meeting: ');a.href=zd.url;a.textContent='Join your Zoom class';a.target='_blank';a.rel='noopener';a.className='btn green';$('studentZoom').replaceChildren(p,a);
+ }catch(err){$('studentZoom').textContent='Could not load your class details: '+err.message;}
+}
+onAuthStateChanged(auth,async user=>{
+ $('logoutBtn').disabled=!user;$('studentArea').classList.add('hidden');$('teacherArea').classList.add('hidden');
+ if(!user){say('Firebase is connected. Register as a student or log in.');return;}
+ if(user.uid===TEACHER_UID){say('Signed in as teacher.');$('teacherArea').classList.remove('hidden');await loadTeacher();}
+ else{say('Signed in. Loading your student dashboard…');await loadStudent(user.uid);}
+});
+$('zoomForm').addEventListener('submit',async e=>{
+ e.preventDefault();if(!auth.currentUser||auth.currentUser.uid!==TEACHER_UID){say('Teacher access required.',true);return;}
+ const c=$('zoomClass').value,url=$('zoomUrl').value.trim(),note=$('zoomNote').value.trim();
+ try{await setDoc(doc(db,'zoomLinks',c),{url,note,updatedAt:serverTimestamp()});say('Zoom link saved for Class '+c+'.');$('zoomForm').reset();}
+ catch(err){say('Could not save Zoom link: '+err.message,true);}
+});
+</script>
+</body></html>
